@@ -1,0 +1,42 @@
+[
+  {
+    "weekId": "2026-W24",
+    "startDate": "2026-06-07",
+    "endDate": "2026-06-13",
+    "allocatedEmployees": [
+      "d45d844e-9670-4055-b8f5-e34becf9dcfb",
+      "062b980e-65ae-49a6-a402-89a93ecba45e"
+    ],
+    "isManualOverride": false
+  },
+  {
+    "weekId": "2026-W25",
+    "startDate": "2026-06-14",
+    "endDate": "2026-06-20",
+    "allocatedEmployees": [
+      "d45d844e-9670-4055-b8f5-e34becf9dcfb",
+      "062b980e-65ae-49a6-a402-89a93ecba45e"
+    ],
+    "isManualOverride": false
+  },
+  {
+    "weekId": "2026-W26",
+    "startDate": "2026-06-21",
+    "endDate": "2026-06-27",
+    "allocatedEmployees": [
+      "d45d844e-9670-4055-b8f5-e34becf9dcfb",
+      "062b980e-65ae-49a6-a402-89a93ecba45e"
+    ],
+    "isManualOverride": false
+  },
+  {
+    "weekId": "2026-W27",
+    "startDate": "2026-06-28",
+    "endDate": "2026-07-04",
+    "allocatedEmployees": [
+      "d45d844e-9670-4055-b8f5-e34becf9dcfb",
+      "062b980e-65ae-49a6-a402-89a93ecba45e"
+    ],
+    "isManualOverride": false
+  }
+]
